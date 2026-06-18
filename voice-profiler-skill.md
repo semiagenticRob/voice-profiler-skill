@@ -52,7 +52,7 @@ Look for the following classes of marker (this is the field's standard inventory
   
 **Syntactic**: sentence length distribution and variance, embedded vs. coordinated clauses, sentence-opener inventory (e.g., "So," "But," "Look,"), self-correction/repair patterns, tag questions ("right?"), conjunctive habits, fragment use, parenthetical density.  
   
-**Punctuation / prosody (in writing)**: em-dash frequency, italicization, parenthetical asides, ellipses, capitalization for emphasis, paragraph-length distribution.  
+**Punctuation / prosody (in writing)**: em-dash frequency (`[ANALYSIS-ONLY]` — record the native rate as a fingerprint marker but do not promote to a replication rule; em-dash is a hard-banned AI tell in 2026 and belongs in the Universal Floor unless the corpus shows 3+ deliberate, non-incidental uses), italicization, parenthetical asides, ellipses, capitalization for emphasis, paragraph-length distribution.  
   
 **Lexical signatures**: phrases that recur across the corpus at notably above-base-rate frequency. These are the hapax-adjacent fingerprints. List them with function (e.g., "as a pacing device," "as a values anchor").  
   

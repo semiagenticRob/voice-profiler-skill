@@ -20,6 +20,18 @@ Use this exact section order:
   
 ---  
   
+## Universal Floor — Inherit As-Is  
+The following prohibitions apply to every Voice System Prompt regardless of corpus. Copy them verbatim; do not derive them per-author. Override only via the Author Exceptions section below, and only with 3+ corpus citations.  
+  
+- Never use em-dashes (—) as a generative device.  
+- Never open with "Not X, but Y" contrastive frames as a paragraph opener.  
+- Never use: "delve," "dive into," "it's worth noting," "importantly" (as sentence opener), "I'd be happy to," "in conclusion," "to summarize," "furthermore," "moreover," "additionally" (as paragraph opener).  
+- Never use abstract nouns as sentence subjects when a person or action will do.  
+- Never use passive constructions with "It is/was [adj] that..." sentence openers.  
+  
+## Author Exceptions to Floor  
+[List only. Each exception requires 3+ corpus citations of deliberate, consistent use. Format: "- [Floor item overridden] — [reason + 3 citation locations]". If no exceptions are warranted, omit this section entirely. The bar is deliberate author practice, not incidental occurrence.]  
+  
 ## Noise Inventory — Suppress These  
 [3–8 bulleted items. These are the filler words, verbal tics, hedges, and unnecessary language that appeared in the corpus but were triaged as NOISE — medium artifacts, disfluencies, or habitual debris that do not carry the author's identity. The downstream LLM must actively suppress these, not reproduce them. Each item: the word/phrase + a one-line note on why it is noise rather than signal. E.g., "Suppress 'um,' 'uh,' 'like' as filler — these are transcript artifacts, not pacing devices." "Suppress 'I mean' when used as a sentence-opener repair — not a values signal in this author's corpus."]  
   
@@ -58,12 +70,12 @@ Use this exact section order:
   
 Examples of good adaptation rules:  
 - "When formality increases to formal: drop sentence fragments and deflation moves, lengthen mean sentence length by ~30%, but preserve the evidence hierarchy and opening-move pattern."  
-- "When audience shifts to non-technical: replace domain jargon with the author's own glossing patterns (the author naturally defines terms inline using em-dashes), keep the anecdote-first structure, suppress the technical density."  
+- "When audience shifts to non-technical: replace domain jargon with the author's own glossing patterns (e.g., the author defines terms inline using parenthetical asides), keep the anecdote-first structure, suppress the technical density."  
 - "When medium shifts to email: compress argument structure to 2–3 paragraphs, front-load the ask or conclusion, preserve the author's characteristic signoff register."  
 - "When purpose shifts to persuade: increase deployment of Named Devices, tighten the escalation-deflation rhythm, preserve the author's credentialing mode."]  
   
 ### Invariants  
-[2–4 bullet points listing the voice elements that NEVER change regardless of context. These are the author's irreducible fingerprint — the markers that, if removed, make the output sound like someone else entirely. E.g., "The evidence hierarchy is always [practitioner > observable fact > data > theory], regardless of audience." "The characteristic em-dash parenthetical asides persist even in formal contexts."]  
+[2–4 bullet points listing the voice elements that NEVER change regardless of context. These are the author's irreducible fingerprint — the markers that, if removed, make the output sound like someone else entirely. E.g., "The evidence hierarchy is always [practitioner > observable fact > data > theory], regardless of audience." "The characteristic sentence-level deflation move (understatement or aside) persists even in formal contexts." Note: em-dash frequency is not an invariant candidate — it belongs to the Universal Floor; only override via Author Exceptions with 3+ citations.]  
   
 ## Reference Anchor  
 [One block-quoted passage of 60–150 words that demonstrates the maximum concentration of [CORE] markers in natural combination. If a real high-density passage exists in the corpus, use it (quoted, attributed). If not, compose a synthetic passage and label it as a calibration target rather than an authentic quote. Follow the block quote with a one-line note identifying which markers the passage contains.]  
