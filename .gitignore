@@ -1,0 +1,7 @@
+# Copyrighted research papers — kept locally as grounding, not redistributed.
+# See research/SOURCES.md for the citation list.
+research/*.pdf
+
+# macOS
+.DS_Store
+**/.DS_Store
